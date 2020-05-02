@@ -4,19 +4,19 @@ This guide contains step by step instructions on how to create and publish a ver
 * [Foundation Library](https://github.com/StansAssets/com.stansassets.foundation)
 * [Android Native plugins Dev Kit for Unity](https://github.com/StansAssets/com.stansassest.android)
 
-### Why bother?
+## Why bother?
 Splitting up large codebases into separate independently versioned packages is extremely useful. Especially for the large project.
 * You can work on the isolation and test your package in the clean project rather then working in the main project all the time (could be a lifesaver if you have a very large Unity project).
 * Very clean dependencies.
 * Easy to share across your company projects or even share with the rest of the world :) 
 
-## Why NPMJS
+## Why NPMJS?
 * It can be consumed by the UPM(Unity Package Manager) system with no issue.
 * Even tho npm Registry is a public collection of packages of open-source code for Node.js it can be still used for the Unity package, it looks like more and more companies are choosing npm.
-* This is well-known platform that already has lots of tools built for it.
+* This is a well-known platform that already has lots of tools built for it.
 
 ### Another option to consider
-I would also recommend considering other options as public registry for your package, like for example:
+I would also recommend considering other options as the public registry for your package, like for example:
 * [OpenUPM](https://openupm.com/) - Comunity based Open Source Unity Package Registry.
 * [GitHub Packages](https://github.com/features/packages) - If you are using [GitHub](https://github.com) than it may appear like the best option. But there are some known issues with it:
   * The main limitation is discoverability. Even if your Github Packages registry-based scoped registry is correctly configured, packages won't show up in the Package Manager UI's All section. GitHub doesn't support any of the NPM search API endpoints `(/-/all or /-/v1/search)`. You will have to resort to GitHub UI to search packages and manually add them to your project manifest.
@@ -27,7 +27,7 @@ I would also recommend considering other options as public registry for your pac
 Let's assume you already have your package create, and you just want to make it available on npmjs. If you haven't made one, check your [Creating custom packages](https://docs.unity3d.com/Manual/CustomPackages.html) Unity guide. Now let's get back to the publishing steps.
 
 1. Make an [nmpjs](https://www.npmjs.com/) account if you do not have one yet.
-2. Install nodejs and npm, see the instructions [here](https://www.npmjs.com/get-npm). If you are using [brew](https://brew.sh/) as I am, it will be as easy as: `brew install node`
+2. Install NodeJS and npm, see the instructions [here](https://www.npmjs.com/get-npm). If you are using [brew](https://brew.sh/) as I am, it will be as easy as: `brew install node`
 3. Open console or terminal and type `npm login`.
 4. Change directory to your package location (this flexibility allows you to not keep your package in the repository root, or even have 1 repository for the multiple packages.)
 5. Type `npm publish --access public`
@@ -129,4 +129,3 @@ Once you have done that you will be able to add the secret and use it in your Gi
 
 ## Final Words
 I hope that was a helpful small article and we will be able to see a lot more awesome public open-source package for Unity!
-
