@@ -99,4 +99,5 @@ public class Unit : IUnit
    * `k_` const or static read-only if intended to be used as constant.
 * Drop redundant initializers (i.e. no `= 0`, `= null`, `= default;`).
 * Drop redundant access specifiers (leave off `private` at type scope).
-* Use readonly where const isn't possible. `static readonly Vector3 k_Direction = Vector3.left;`   
+* Use readonly where const isn't possible. 
+   * `static readonly Vector3 k_Direction = Vector3.left;`   
