@@ -1,6 +1,7 @@
 * Our standard designed to match Unity package world conventions as closely as possible. For the rules not mentioned here please use [Microsoft's Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/).
 * This document includes a subset of the most used rules
 * If the compiler does not require something, leave it out (i.e. `this`. prefix, default access levels, `Attribute` postfix, etc.)
+* If text pr expressions can be minimized, do this. Unless it makes it hard to read/understand, use you own judgment. 
 
 ## Encoding
 * Text file encoding is UTF8 with no BOM, using LF (unix) line endings.
