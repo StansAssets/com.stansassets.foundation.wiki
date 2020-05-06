@@ -32,6 +32,11 @@
 * Wrap code once it gets to around 120 columns wide to keep side-by-side diffs sane (not a hard limit; use your judgment).
 * When necessary, break lines after boolean operators in conditional expressions, after `;` in for-statements, and after `,` in function calls
 
+## Blank lines
+* Never put more than one blank line between code.
+* Put exactly one blank line between multi-line methods and properties.
+* Blank line between one-line methods, properties, and files is not required but not forbidden either. Use your own judgment. 
+
 ## Comments
 * Documenting the **why** is far more important than the **what** or **how**.
 * Document anything that would surprise another engineer (or yourself in six months when you've forgotten it).
@@ -93,6 +98,7 @@ public class Unit : IUnit
 }
 ```
 ## Fields
+* Use PascalCase with no prefix.
 * Use prefix & PascalCase for `private` field naming.
    * `m_` instance field.
    * `s_` static read-write field, 
@@ -101,3 +107,13 @@ public class Unit : IUnit
 * Drop redundant access specifiers (leave off `private` at type scope).
 * Use readonly where const isn't possible. 
    * `static readonly Vector3 k_Direction = Vector3.left;`   
+
+## Events
+* Do not declare new delegate types. Use `Action<T>` instead.
+* Do not expose public delegate fields. Use events instead.
+* Include one participle-form verb in the event name (generally ending in -ed or -ing, ex. occurred, loading, started, given).
+* If `event Action` need to pass more then 1 parameter. Consider using `struct` as an action argument.
+
+## Attributes
+* Drop 'Attribute' postfix when applying an attribute.
+* 
