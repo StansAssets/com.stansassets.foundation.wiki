@@ -3,6 +3,7 @@ A small article to help you with day to day [Git](https://git-scm.com/) commands
 ## Day to day commands
 * `git status` - Your current repository status.
 * `git clean -f` - Removes untracked files.
+* `git clean -fd` - Removes untracked files & directories.
 * `git reset --hard ` - Discard all local changes.
 * `git reset --hard origin/master` - Discard all local changes & local commits.
 * `git add -A` - Add all untracked fiels.
