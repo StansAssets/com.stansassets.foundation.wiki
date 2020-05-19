@@ -62,4 +62,13 @@ Yoy can also install this package via Git URL. To load a package from a Git URL:
   * You can find all the available releases [here](https://github.com/StansAssets/com.stansassets.foundation/releases).
   * The latest available release version is [![Last Release](https://img.shields.io/github/v/release/stansassets/com.stansassets.foundation)](https://github.com/StansAssets/com.stansassets.foundation/releases/latest)
 
+### Referencing packages from private repositories by SSH
+Unity Package Manager supports referencing packages from private repositories by SSH, see an example:
+`"com.company.app": "ssh://git@github.com/Company/app.git#X.Y.Z"`.
+But easy to stumble if doing it the first time because Unity Package Manager requires the only SSH key without a passphrase. A quick guide to starting with:
+* Start Git Bash and generate SSH key without a passphrase if you don't have one already. ([Git SSH Guide](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent))
+* Add SSH key to an ssh-agent. Reboot PC.
+* Create some temporary directory on a PC and go there by executing command `cd C:\Repositories\SSHTestRepository`. Clone repository that going to be referenced as a package with `git clone git@github.com/Company/app.git`, agree with adding to a hosts list.
+* Done! Feel free to delete previously cloned repository.
+
 For more information about what protocols Unity supports, see [Git URLs](https://docs.unity3d.com/Manual/upm-git.html).
