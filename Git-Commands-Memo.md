@@ -51,7 +51,7 @@ For git **1.7.3** or above you can use
 * `git pull --recurse-submodules`
 
 if you want to pull your submodules to the latest commits instead of the current commit the repo points to.
-See [git-submodule](`https://mirrors.edge.kernel.org/pub/software/scm/git/docs/git-submodule.html`) for details
+See [git-submodule](https://mirrors.edge.kernel.org/pub/software/scm/git/docs/git-submodule.html) for details
 
 
 ## Common problems
