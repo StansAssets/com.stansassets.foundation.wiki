@@ -40,6 +40,20 @@ D---E---F---G master
 ```
 * `git push -f` - Once you are done with local rebase, you need to force push the changed branch to the remote repository.
 
+## Submodules
+If it's the first time you check-out a repo you need to use `--init` first.
+* `git submodule update --init --recursive`
+
+For git **1.8.2** or above, the option `--remote` was added to support updating to latest tips of remote branches:
+* `git submodule update --recursive --remote`
+
+For git **1.7.3** or above you can use 
+* `git pull --recurse-submodules`
+
+if you want to pull your submodules to the latest commits instead of the current commit the repo points to.
+See [git-submodule](`https://mirrors.edge.kernel.org/pub/software/scm/git/docs/git-submodule.html`) for details
+
+
 ## Common problems
 The solution to some well-know mistakes when working with git-flow.
 
