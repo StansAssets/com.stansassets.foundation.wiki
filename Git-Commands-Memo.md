@@ -25,7 +25,7 @@ It is possible that a merge failure will prevent this process from being complet
 * `git rebase --skip` - To bypass the commit that caused the merge failure.
 * `git rebase --abort` - Abort the rebase process. 
 
-Assume the following history exists and the current branch is "topic":
+Assume the following history exists and the current branch is **topic**:
 ```
       A---B---C topic
      /
@@ -34,11 +34,40 @@ D---E---F---G master
 From this point, the result of the following command `git pull --rebase origin master`
 would be:
 ```
-              A'--B'--C' topic
+              A--B--C topic
              /
 D---E---F---G master
 ```
 * `git push -f` - Once you are done with local rebase, you need to force push the changed branch to the remote repository.
+
+## Cherry Pick
+
+**When should I use cherry-pick?**
+
+The short answer is: as rarely as possible. The reason why you should use cherry-pick rarely is that it easily creates "duplicate" commits: when you integrate a commit into your HEAD branch using cherry-pick, Git has to create a new commit with the exact same contents. It is, however, a completely **new commit object with its own, new SHA identifier.**
+
+Whenever you can use a traditional Merge or Rebase to integrate, you should do so. Cherry-pick should be reserved for cases where this is not possible, e.g. when a Hotfix has to be created or when you want to save just one/few commits from an otherwise abandoned branch.
+
+You only need to provide the SHA identifier of the commit you want to integrate into your current HEAD branch:
+* `git cherry-pick af02e0b`
+
+You can also instruct Git to only add the commit's changes to your Working Copy - without directly committing them:
+* `git cherry-pick af02e0b --no-commit`
+
+Assume the following history exists and the current branch is **topic**:
+```
+      A---B---C topic
+     /
+D---E---F---G master
+```
+
+From this point, the result of the following command `git cherry-pick F`
+would be:
+```
+      A---B---C---F topic
+     /
+D---E---F---G master
+```
 
 ## Submodules
 If it's the first time you check-out a repo you need to use `--init` first.
