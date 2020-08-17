@@ -103,5 +103,11 @@ The solution to some well-know mistakes when working with git-flow.
 2. Check your global `.gitignore`.
   * Windows cmd `%USERPROFILE%\.gitignore`
   * *nix or Windows git bash: `open ~/.gitignore_global`
+
+### How to delete a tag from remote repo
+```
+git tag -d [tag];
+git push origin :[tag]
+```
   
  
