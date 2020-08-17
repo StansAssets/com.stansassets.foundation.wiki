@@ -14,6 +14,13 @@ A small article to help you with day to day [Git](https://git-scm.com/) commands
 * `git checkout <branch_name>` - Switch to the branch .
 * `git push -u origin <branch_name>` - Push your branch to the remote repository.
 
+#### Reset local repository branch to be just like remote repository HEAD
+
+```
+git fetch origin
+git reset --hard origin/master
+```
+
 ### Delete a branch
 * `git branch -d <branch>` - Delete a branch on your local filesystem.
 * `git push origin <branch>` - Delete a branch on the remote repository.
