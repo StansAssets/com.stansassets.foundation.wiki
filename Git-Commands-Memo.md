@@ -92,9 +92,9 @@ See [git-submodule](https://mirrors.edge.kernel.org/pub/software/scm/git/docs/gi
 ## Tags
 
 Create Tag For Last Commit
-`git tag <tag_name> HEAD`   (for the last commit)
-`git tag <tag_name> HEAD~1`  (for the commit before HEAD)
-`git tag <tag_name> HEAD~2`  (for two commits before HEAD)
+* `git tag <tag_name> HEAD`   (for the last commit)
+* `git tag <tag_name> HEAD~1`  (for the commit before HEAD)
+* `git tag <tag_name> HEAD~2`  (for two commits before HEAD)
 
 Delete a tag from remote repo
 ```
