@@ -3,6 +3,9 @@
 * If the compiler does not require something, leave it out (i.e. `this`. prefix, default access levels, `Attribute` postfix, etc.)
 * If text pr expressions can be minimized, do this. Unless it makes it hard to read/understand, use you own judgment. 
 
+### IDE Settings
+* [Rider Settings File](https://github.com/StansAssets/Unity-Project-Sample/blob/master/Meta/Resharper/StansAssets.Global.DotSettings)
+
 ## Encoding
 * Text file encoding is UTF8 with no BOM, using LF (unix) line endings.
 * 4-wide tab stops, using spaces only (no tab characters)
