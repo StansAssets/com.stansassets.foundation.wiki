@@ -102,6 +102,38 @@ git tag -d [tag];
 git push origin :[tag]
 ```
 
+## LFS
+Git is a distributed version control system, meaning the entire history of the repository is transferred to the client during the cloning process. For projects containing large files, particularly large files that are modified regularly, this initial clone can take a huge amount of time, as every version of every file has to be downloaded by the client. Git LFS (Large File Storage) is a Git extension developed by Atlassian, GitHub, and a few other open source contributors, that reduces the impact of large files in your repository by downloading the relevant versions of them lazily. Specifically, large files are downloaded during the checkout process rather than during cloning or fetching. [Read more how it works.](https://www.atlassian.com/git/tutorials/git-lfs#installing-git-lfs)
+
+First of all, when you ready to use git lfs in your project here is what you need to do:
+
+**Install Git-LFS** - [Download Git-LFS](https://git-lfs.github.com/)
+Or if you on mac
+```
+Homebrew:brew install git-lfs
+MacPorts: port install git-lfs
+```
+
+**Install into your project.**
+* `git lfs install`
+
+**Select files to track.**
+* `git lfs track "*.psd"`
+
+This will create or add extensions to the `.gitattributes` file. Make sure to add this file into your reprository. 
+
+Now all the **new** files with `*.psd` extension will be uploaded to LFS storage. But all the **existing** files will be still partf or the git and not part of lfs. To remove it from git and move/upload to lfs use:
+* `git lfs migrate import --include="*.png,*.psd"`
+
+To print all the LFS tracked files use:
+* `git lfs ls-files`
+
+Now if you wan't to remove files from LFS and put it back to git, here is an example how to do that
+* `git lfs untrack "*.psd"`
+* `git rm --cached "*.psd"`
+* `git add -A`
+* `git commit -am "psd moved from lfs to git"`
+* `git push`
 
 ## Common problems
 The solution to some well-know mistakes when working with git-flow.
