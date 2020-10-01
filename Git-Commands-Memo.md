@@ -148,5 +148,22 @@ The solution to some well-know mistakes when working with git-flow.
 2. Check your global `.gitignore`.
   * Windows cmd `%USERPROFILE%\.gitignore`
   * *nix or Windows git bash: `open ~/.gitignore_global`
-  
+
+### Remove commits history
+This is useful if you want to delete all your commit history but keep the code in its current state or part of the code. It is very safe to do it as in the following:
+* `git checkout --orphan <name_you_choose_for_orphan_branch>`.
+* `git add -A` (you can remove any unwanted files manually).
+* `git branch -D master` - Delete the branch.
+* `git branch -m master` - Rename the current branch to master.
+* `git push -f origin master` - Finally, force update your repository.
+
+
+
+
+
+
+
+
+
+
  
