@@ -9,6 +9,7 @@
 #### Patterns
 * [Event Bus](https://github.com/StansAssets/com.stansassets.foundation/wiki/Event-Bus)
 * [Objects Pool](https://github.com/StansAssets/com.stansassets.foundation/wiki/Pooling-Pattern)
+* [Service Locator](https://github.com/StansAssets/com.stansassets.foundation/wiki/Service-Locator)
 
 #### UPM Packages
 * [Packages CI CD](https://github.com/StansAssets/com.stansassets.foundation/wiki/Packages-CI-CD)
