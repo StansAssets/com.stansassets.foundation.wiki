@@ -8,6 +8,7 @@
 
 #### Patterns
 * [Event Bus](https://github.com/StansAssets/com.stansassets.foundation/wiki/Event-Bus)
+* [Singleton](https://github.com/StansAssets/com.stansassets.foundation/wiki/Singleton)
 * [Objects Pool](https://github.com/StansAssets/com.stansassets.foundation/wiki/Pooling-Pattern)
 * [Service Locator](https://github.com/StansAssets/com.stansassets.foundation/wiki/Service-Locator)
 
