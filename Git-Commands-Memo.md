@@ -76,6 +76,9 @@ would be:
 D---E---F---G master
 ```
 
+If you do now want to commit changes right after the cherry-picl
+* `git cherry-pick -n F`
+
 ## Submodules
 If it's the first time you check-out a repo you need to use `--init` first.
 * `git submodule update --init --recursive`
