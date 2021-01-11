@@ -14,6 +14,11 @@ A small article to help you with day to day [Git](https://git-scm.com/) commands
 * `git checkout <branch_name>` - Switch to the branch .
 * `git push -u origin <branch_name>` - Push your branch to the remote repository.
 
+Sometimes after a sprint, all the remaining branches are just taking up space.
+Here's a small snippet to remove all your local branches but keep the one you need `<branch_name>` in one go.
+
+* `git branch | grep -v "<branch_name>" | xargs git branch -D` 
+
 #### Reset local repository branch to be just like remote repository HEAD
 
 ```
