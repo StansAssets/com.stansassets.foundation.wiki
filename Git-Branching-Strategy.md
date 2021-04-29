@@ -19,7 +19,7 @@ For the ongoing development, we will have 3 types of branches.
 * Chores - Refactor / Fixes / Improvments not visible to the user.
 
 Such branches will be eventually merged back into the development branch. Each branch is as small as possible. 
-Brach should be prefixed based on the type. Use the following prefixes: feat/, fix/ chore/.
+Branch should be prefixed based on the type. Use the following prefixes: feat/, fix/ chore/.
 For example: feat/text-char-message-edit or chore/unused-code-clean-up
 
 ### Release staging branches
