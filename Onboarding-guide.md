@@ -1,0 +1,3 @@
+# Onboarding guide
+
+(Draft)
