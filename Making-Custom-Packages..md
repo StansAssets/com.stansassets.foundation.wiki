@@ -1,0 +1,1 @@
+"testables": ["com.unity.some-package", "com.unity.other-package"]
