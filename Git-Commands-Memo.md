@@ -52,6 +52,19 @@ D---E---F---G master
 ```
 * `git push -f` - Once you are done with local rebase, you need to force push the changed branch to the remote repository.
 
+## Undoing rebase
+
+In order to undo rebase firstly, we need to find the commit right before the rebase this can be done by using:
+* `git reflog`
+
+Suppose the old commit was **HEAD@{5}** in the ref log:
+
+* `git reset --hard HEAD@{5}`
+
+Then to complete action:
+
+* `git push -f branch` 
+
 ## Cherry Pick
 
 **When should I use cherry-pick?**
