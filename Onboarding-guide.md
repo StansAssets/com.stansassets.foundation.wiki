@@ -25,4 +25,9 @@ Firstly you need to read the Welcome book and set up a private entrepreneur acco
 * [Code Convention Unity C#](https://github.com/StansAssets/com.stansassets.foundation/wiki/Code-Convention-Unity-C%23)
 * [Unity Project Convention](https://github.com/StansAssets/com.stansassets.foundation/wiki/Unity-Project-Convention)
 
+#### (Developers) Packages that recommended to check 
+
+* [com.stansassets.foundation](https://github.com/StansAssets/com.stansassets.foundation) - Foundation Library is a free open source product that contains lots of useful APIs, Utilities and Extension methods. We do not provide any articles or tutorials for these plugins. But we do try to keep every public API documented and self-explanatory.
+* [com.stansassets.scene-management](https://github.com/StansAssets/com.stansassets.scene-management) - Provides a set of tools to organize scene loading and management in the Unity project.
+
 (Draft)
