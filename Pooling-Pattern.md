@@ -100,9 +100,9 @@ prefabsPool.Release(instance);
 
 ### Component Pool
 
-Besides the cases where you need only a pure GameObject entity instantiated from the prefab source, there are cases where you want to have a component instance from the prefab root. So this pool implementation is exactly about it.
+Besides the cases where you need only a pure `GameObject` entity instantiated from the prefab source, there are cases where you want to have a component instance from the prefab root. So this pool implementation is exactly about it.
 
-`ComponentPool` default implementation will use Object.Instantiate(sourcePrefab).GetComponent<T>() as the create action, and `component.gameObject.SetActive()`  when pool entity is taken or released.
+`ComponentPool` default implementation will use `Object.Instantiate(sourcePrefab).GetComponent<T>()` as the create action, and `component.gameObject.SetActive()`  when pool entity is taken or released.
 
 My fancy component which I want to pool:
 
