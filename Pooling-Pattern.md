@@ -114,7 +114,7 @@ public class MyComponent : MonoBehaviour
 }
 ```
 
-Component Pool use-case:
+`ComponentPool` use-case:
 
 ```csharp
 // Pool initialization
@@ -129,6 +129,8 @@ componentPool.Release(componentInstance);
 
 Another variant of `ComponentPool` gives more freedom for developers to define `onCreate`, `onGet` and `onRelease` actions.
 Implementation of this `ComponentPool` will use `Object.Instantiate(Object).GetComponent<T>()`  as the create action. `onGet` and `onRelease` action declaration is your responsibility as a developer.
+
+`ComponentPool` use-case:
 
 ```csharp
 // Pool initialization
