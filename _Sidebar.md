@@ -1,6 +1,7 @@
 #### Git
 * [Git Commands Memo](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Commands-Memo)
 * [Git Branching Strategy](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Branching-Strategy)
+* [Git Branching Strategy](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Branching-Strategy)
 
 #### Convention
 * [Onboarding guide](https://github.com/StansAssets/com.stansassets.foundation/wiki/Onboarding-guide)
