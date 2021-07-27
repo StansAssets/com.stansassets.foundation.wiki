@@ -1,7 +1,7 @@
 #### Git
 * [Git Commands Memo](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Commands-Memo)
 * [Git Branching Strategy](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Branching-Strategy)
-* [Git Branching Strategy](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Branching-Strategy)
+* [(SSH) On Windows](https://github.com/StansAssets/com.stansassets.foundation/wiki/(SSH)-Set-up-SSH-on-Windows-easily)
 
 #### Convention
 * [Onboarding guide](https://github.com/StansAssets/com.stansassets.foundation/wiki/Onboarding-guide)
