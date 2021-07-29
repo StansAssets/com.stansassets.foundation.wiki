@@ -15,12 +15,12 @@ Like any other pattern, it's very easy to misuse it or use it for not appropriat
 #### Subscribe and Post
 
 First of all you need to make a new `EventBus` instance:
-```
+```csharp
 var eventBus = new EventBus();
 ```
 
 Before you can post any events make sure you declare few event classes to work with.
-```
+```csharp
 public class SampleEvent : IEvent
 {
     public string Data { get; set; }
@@ -34,7 +34,7 @@ public class AnotherSampleEvent : IEvent
 ```
 
 Now you can subscribe to event:
-```
+```csharp
 eventBus.Subscribe<SampleEvent>((e) =>
 {
     Debug.Log(e.Data);
@@ -55,7 +55,7 @@ Since this is static bus *DO NOT USE* it when you making a package, since it may
 
 It only make sense to use it inside the project you maintain and own.
 Here is how the same subscribe & post flow will look like when using `StaticBus`:
-```
+```csharp
 var e = new SampleEvent { Data = "Hello World" };
 StaticBus<SampleEvent>.Subscribe<SampleEvent>((e) =>
 {
@@ -69,8 +69,8 @@ StaticBus<SampleEvent>.Post(e);
 #### Using with pool
 Another interesting example wold be to look at how you can combine events with pool:
 
-```
- public class SamplePooledEvent : IEvent
+```csharp
+public class SamplePooledEvent : IEvent
 {
     static readonly DefaultPool<SamplePooledEvent> s_EventsPool = new DefaultPool<SamplePooledEvent>();
     public string Data { get; private set; }
@@ -90,14 +90,14 @@ Another interesting example wold be to look at how you can combine events with p
 ```
 
 Now here is how posting event would look like:
-```
+```csharp
 var e = SamplePooledEvent.GetPooled("Hello World");
 StaticBus<SamplePooledEvent>.Post(e);
 SamplePooledEvent.Release(e);
 ```
 
 We can go further and add `IDisposable` wrapper around it:
-```
+```csharp
 public class SamplePooledEvent : IEvent
 {
     static readonly DefaultPool<SamplePooledEvent> s_EventsPool = new DefaultPool<SamplePooledEvent>();
@@ -112,7 +112,7 @@ public class SamplePooledEvent : IEvent
         return poolable;
     }
 }
-```
+```csharp
 Now it's even easier to post an event:
 ```
 using (SamplePooledEvent.GetPoolable("Hello World", out var evt))
