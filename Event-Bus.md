@@ -112,9 +112,9 @@ public class SamplePooledEvent : IEvent
         return poolable;
     }
 }
-```csharp
-Now it's even easier to post an event:
 ```
+Now it's even easier to post an event:
+```csharp
 using (SamplePooledEvent.GetPoolable("Hello World", out var evt))
 {
     StaticBus<SamplePooledEvent>.Post(e);
