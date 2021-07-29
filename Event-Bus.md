@@ -42,7 +42,7 @@ eventBus.Subscribe<SampleEvent>((e) =>
 ```
 
 And post an event:
-```
+```csharp
 var e = new SampleEvent { Data = "Hello World" };
 eventBus.Post(e);
 ```
