@@ -4,7 +4,6 @@
 * [Windows SSH Setup](https://github.com/StansAssets/com.stansassets.foundation/wiki/Windows-SSH-Setup)
 
 #### Convention
-* [Onboarding guide](https://github.com/StansAssets/com.stansassets.foundation/wiki/Onboarding-guide)
 * [Code of Conduct](https://github.com/StansAssets/com.stansassets.foundation/wiki/Code-of-Conduct)
 * [Code Convention Unity C#](https://github.com/StansAssets/com.stansassets.foundation/wiki/Code-Convention-Unity-C%23)
 * [Unity Project Convention](https://github.com/StansAssets/com.stansassets.foundation/wiki/Unity-Project-Convention)
