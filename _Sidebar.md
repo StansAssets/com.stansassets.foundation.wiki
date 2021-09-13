@@ -1,3 +1,6 @@
+#### Basic Information
+* [Welcome book](https://drive.google.com/file/d/1JaJOiVu5a8lLmo6IJeT8pMFJyoA1ZFMR/view)
+
 #### Git
 * [Git Commands Memo](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Commands-Memo)
 * [Git Branching Strategy](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Branching-Strategy)
@@ -17,6 +20,3 @@
 #### UPM Packages
 * [Packages CI CD](https://github.com/StansAssets/com.stansassets.foundation/wiki/Packages-CI-CD)
 * [Publish Unity package with NPMJS](https://github.com/StansAssets/com.stansassets.foundation/wiki/Publish-Unity-package-with-NPMJS)
-
-#### Additional Information
-* [Welcome book](https://drive.google.com/file/d/1JaJOiVu5a8lLmo6IJeT8pMFJyoA1ZFMR/view)
