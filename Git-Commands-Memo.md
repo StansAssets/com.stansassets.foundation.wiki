@@ -8,6 +8,7 @@ A small article to help you with day to day [Git](https://git-scm.com/) commands
 * `git reset --hard origin/master` - Discard all local changes & local commits.
 * `git add -A` - Add all untracked fiels.
 * `git commit -am "<commit_message>”` - Commit.
+* `git rm --cached -r.` - Clear cache
 
 ## Branches 
 * `git checkout -b <branch_name> master` - Create feature branch of master. Master branch name is optional if currently inside the **master** branch.
@@ -177,6 +178,14 @@ This is useful if you want to delete all your commit history but keep the code i
 * `git branch -D master` - Delete the branch.
 * `git branch -m master` - Rename the current branch to master.
 * `git push -f origin master` - Finally, force update your repository.
+
+
+#### Reset local changes, that can't be discarded in local branch by some issues
+
+```
+git rm --cached -r.
+git reset --hard
+```
 
 
 
