@@ -187,6 +187,14 @@ git clean -fd
 git rm --cached -r .
 git reset --hard
 git status
+
+In case if this is not working (because this was not working for me), the following hack may work:
+
+git rm --cached -r .
+git reset --hard
+git rm .gitattributes
+git reset .
+git checkout .
 ```
 
 
