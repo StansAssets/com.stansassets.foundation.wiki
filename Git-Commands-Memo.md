@@ -157,6 +157,9 @@ Now if you wan't to remove files from LFS and put it back to git, here is an exa
 * `git commit -am "psd moved from lfs to git"`
 * `git push`
 
+We recommend use following parameters in .gitattributes  file for .assets files
+* '*.asset filter=lfs diff=lfs merge=lfs -text'
+
 ## Common problems
 The solution to some well-know mistakes when working with git-flow.
 
