@@ -9,6 +9,7 @@ A small article to help you with day to day [Git](https://git-scm.com/) commands
 * `git add -A` - Add all untracked fiels.
 * `git commit -am "<commit_message>”` - Commit.
 * `git rm --cached -r .` - Clear cache
+* `git reset HEAD~ --soft`  - Undo the last commit, but leave the changes available
 
 ## Branches 
 * `git checkout -b <branch_name> master` - Create feature branch of master. Master branch name is optional if currently inside the **master** branch.
