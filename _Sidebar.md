@@ -1,5 +1,4 @@
 #### Basic Information
-* [Welcome book](https://drive.google.com/file/d/1JaJOiVu5a8lLmo6IJeT8pMFJyoA1ZFMR/view)
 
 #### Git
 * [Git Commands Memo](https://github.com/StansAssets/com.stansassets.foundation/wiki/Git-Commands-Memo)
