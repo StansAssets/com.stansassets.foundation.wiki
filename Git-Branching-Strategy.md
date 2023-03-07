@@ -35,7 +35,10 @@ Hotfixes are production issues that need an immediate fix before a planned relea
 See the branching graph below:
 ![gitflow](https://user-images.githubusercontent.com/12031497/89415857-27408600-d735-11ea-8bac-6a9a3a91fe15.png)
 
-# Roomful Packages Git Workflow
+# Conventional Commits
+A specification for adding human and machine-readable meaning to commit messages can be found [here](https://www.conventionalcommits.org/en/v1.0.0-beta.4/).
+
+# Packages Git Workflow
 This workflow is optimized for frequent releases in a continuous delivery model. 
 There is only one permanent branch called **master**. To work on a new task a developer creates [a feat/fix/chore branch](#https://github.com/Roomful/RoomfulUnity1/wiki/Git-Workflow#feature--fix--chore-branches) from **master** and commits their work to this feature branch. 
 
