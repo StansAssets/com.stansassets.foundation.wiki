@@ -21,6 +21,16 @@ Here's a small snippet to remove all your local branches but keep the one you ne
 
 * `git branch | grep -v "<branch_name>" | xargs git branch -D` 
 
+### Reset local commit
+
+Without destroying the work you've done:
+
+* `git reset --soft HEAD~1` 
+
+Delete the most recent commit and remove changes:
+
+* `git reset --hard HEAD~1` 
+
 #### Reset local repository branch to be just like remote repository HEAD
 
 ```
